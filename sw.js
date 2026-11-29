@@ -1,6 +1,6 @@
-/* Larder offline copy. Build 22e2ff3ea2ce. Pages: network first, so a deploy shows at once. */
-const CACHE = 'larder-22e2ff3ea2ce';
-const FILES = ["./", "./index.html", "./offline.html", "./manifest.webmanifest", "./assets/larder.css", "./assets/larder.js", "./assets/pwa.js", "./assets/fonts.css", "./assets/fonts/archivo.woff2", "./assets/fonts/source-sans-3.woff2", "./img/stockpot.jpg", "./assets/sync.js", "./w/2026-11-23-k7q2/R12/", "./w/2026-11-23-k7q2/R13/", "./w/2026-11-23-k7q2/R14/", "./w/2026-11-23-k7q2/R15/", "./w/2026-11-23-k7q2/R16/", "./w/2026-11-23-k7q2/cookbook/", "./w/2026-11-23-k7q2/", "./w/2026-11-23-k7q2/menu/", "./w/2026-11-23-k7q2/shop/", "./w/2026-11-23-k7q2/sunday/", "./img/R12_corn-fed-roast-chicken.jpg", "./img/shepherds-pie.jpg", "./img/R13_chicken-shawarma-bowls.jpg", "./img/R14_harissa-salmon.jpg", "./img/R16_gochujang-pork-shoulder-stew.jpg", "./img/R15_lamb-carrot-meatballs-tagliatelle.jpg"];
+/* Larder offline copy. Build c87aeadd6208. Pages: network first, so a deploy shows at once. */
+const CACHE = 'larder-c87aeadd6208';
+const FILES = ["./", "./index.html", "./offline.html", "./manifest.webmanifest", "./assets/larder.css", "./assets/larder.js", "./assets/pwa.js", "./assets/fonts.css", "./assets/fonts/archivo.woff2", "./assets/fonts/source-sans-3.woff2", "./img/stockpot.jpg", "./assets/sync.js", "./w/2026-11-30-v8n3/R12/", "./w/2026-11-30-v8n3/R17/", "./w/2026-11-30-v8n3/R19/", "./w/2026-11-30-v8n3/R20/", "./w/2026-11-30-v8n3/cookbook/", "./w/2026-11-30-v8n3/", "./w/2026-11-30-v8n3/menu/", "./w/2026-11-30-v8n3/shop/", "./w/2026-11-30-v8n3/sunday/", "./img/R12_corn-fed-roast-chicken.jpg", "./img/R17_chicken-mushroom-spinach-orzo.jpg", "./img/R19_pork-apple-red-cabbage-traybake.jpg", "./img/R20_baked-cod-butter-beans.jpg"];
 const SYNC_ORIGIN = "https://larder-sync.andersonjosephwilliam.workers.dev";
 self.addEventListener('install', function (event) {
   event.waitUntil(caches.open(CACHE).then(function (cache) {
