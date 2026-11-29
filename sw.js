@@ -1,6 +1,6 @@
-/* Larder offline copy. Build c87aeadd6208. Pages: network first, so a deploy shows at once. */
-const CACHE = 'larder-c87aeadd6208';
-const FILES = ["./", "./index.html", "./offline.html", "./manifest.webmanifest", "./assets/larder.css", "./assets/larder.js", "./assets/pwa.js", "./assets/fonts.css", "./assets/fonts/archivo.woff2", "./assets/fonts/source-sans-3.woff2", "./img/stockpot.jpg", "./assets/sync.js", "./w/2026-11-30-v8n3/R12/", "./w/2026-11-30-v8n3/R17/", "./w/2026-11-30-v8n3/R19/", "./w/2026-11-30-v8n3/R20/", "./w/2026-11-30-v8n3/cookbook/", "./w/2026-11-30-v8n3/", "./w/2026-11-30-v8n3/menu/", "./w/2026-11-30-v8n3/shop/", "./w/2026-11-30-v8n3/sunday/", "./img/R12_corn-fed-roast-chicken.jpg", "./img/R17_chicken-mushroom-spinach-orzo.jpg", "./img/R19_pork-apple-red-cabbage-traybake.jpg", "./img/R20_baked-cod-butter-beans.jpg"];
+/* Larder offline copy. Build 84773c1e4108. Pages: network first, so a deploy shows at once. */
+const CACHE = 'larder-84773c1e4108';
+const FILES = ["./", "./index.html", "./offline.html", "./manifest.webmanifest", "./assets/larder.css", "./assets/larder.js", "./assets/pwa.js", "./assets/fonts.css", "./assets/fonts/archivo.woff2", "./assets/fonts/source-sans-3.woff2", "./img/stockpot.jpg", "./assets/sync.js", "./w/2026-11-30-v8n3/R12/", "./w/2026-11-30-v8n3/R17/", "./w/2026-11-30-v8n3/R19/", "./w/2026-11-30-v8n3/cookbook/", "./w/2026-11-30-v8n3/", "./w/2026-11-30-v8n3/menu/", "./w/2026-11-30-v8n3/shop/", "./w/2026-11-30-v8n3/sunday/", "./img/R12_corn-fed-roast-chicken.jpg", "./img/R17_chicken-mushroom-spinach-orzo.jpg", "./img/R19_pork-apple-red-cabbage-traybake.jpg"];
 const SYNC_ORIGIN = "https://larder-sync.andersonjosephwilliam.workers.dev";
 self.addEventListener('install', function (event) {
   event.waitUntil(caches.open(CACHE).then(function (cache) {
