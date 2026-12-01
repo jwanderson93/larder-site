@@ -1,5 +1,5 @@
-/* Larder offline copy. Build 073e9d5acd11. Pages: network first, so a deploy shows at once. */
-const CACHE = 'larder-073e9d5acd11';
+/* Larder offline copy. Build 7d0bee47b23c. Pages: network first, so a deploy shows at once. */
+const CACHE = 'larder-7d0bee47b23c';
 const FILES = ["./", "./index.html", "./offline.html", "./manifest.webmanifest", "./assets/larder.css", "./assets/larder.js", "./assets/pwa.js", "./assets/fonts.css", "./assets/fonts/archivo.woff2", "./assets/fonts/source-sans-3.woff2", "./img/stockpot.jpg", "./assets/sync.js", "./w/2026-11-30-v8n3/R12/", "./w/2026-11-30-v8n3/R17/", "./w/2026-11-30-v8n3/R19/", "./w/2026-11-30-v8n3/cookbook/", "./w/2026-11-30-v8n3/", "./w/2026-11-30-v8n3/menu/", "./w/2026-11-30-v8n3/shop/", "./w/2026-11-30-v8n3/sunday/", "./img/R12_corn-fed-roast-chicken.jpg", "./img/R17_chicken-mushroom-spinach-orzo.jpg", "./img/R19_pork-apple-red-cabbage-traybake.jpg"];
 const SYNC_ORIGIN = "https://larder-sync.andersonjosephwilliam.workers.dev";
 self.addEventListener('install', function (event) {
