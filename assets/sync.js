@@ -5,7 +5,7 @@
   var MAX_NOTE = 160;
   var ID = /^[A-Za-z0-9][A-Za-z0-9_-]{0,40}$/;
   var AT = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}\.\d{3}Z$/;
-  var VERDICTS = { make_again: 1, fine: 1, dont_offer: 1 };
+  var VERDICTS = { loved: 1, fine: 1, not_again: 1 };
   var MOVES = { in: 1, out: 1, used: 1 };
   var SKIP_TO = { freezer: 1, tomorrow: 1, leave: 1 };
   var PICKS = { chosen: 1, passed: 1 };

@@ -239,9 +239,9 @@ main { display: block; }
 .segmented .btn:hover { background: var(--sunk); }
 .segmented .btn[aria-pressed="true"] { color: var(--on-state); box-shadow: none; }
 .segmented .btn[aria-pressed="true"]::before { content: ""; width: 10px; height: 6px; border-left: 2.5px solid currentColor; border-bottom: 2.5px solid currentColor; transform: rotate(-45deg) translate(1px, -2px); animation: pop 0.25s var(--ease-spring); }
-.segmented [data-verdict="make_again"][aria-pressed="true"] { background: var(--herb); }
+.segmented [data-verdict="loved"][aria-pressed="true"] { background: var(--herb); }
 .segmented [data-verdict="fine"][aria-pressed="true"] { background: var(--rim); }
-.segmented [data-verdict="dont_offer"][aria-pressed="true"] { background: var(--tomato); }
+.segmented [data-verdict="not_again"][aria-pressed="true"] { background: var(--tomato); }
 .verdicts { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
 
 /* ---------- Status and notes ---------- */

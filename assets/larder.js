@@ -14,7 +14,7 @@
   var page = doc.body.getAttribute("data-page");
   var MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
   var DAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
-  var VERDICT_WORDS = { make_again: "Loved it", fine: "Fine", dont_offer: "Not again" };
+  var VERDICT_WORDS = { loved: "Loved it", fine: "Fine", not_again: "Not again" };
 
   function $(sel, root) { return (root || doc).querySelector(sel); }
   function $$(sel, root) { return Array.prototype.slice.call((root || doc).querySelectorAll(sel)); }
@@ -1202,7 +1202,7 @@
     var lib = load("larder-library", {});
     var list = $("#book");
     var rows = $$("#book > li");
-    var rank = { make_again: 0, fine: 1, "": 2, dont_offer: 3 };
+    var rank = { loved: 0, fine: 1, "": 2, not_again: 3 };
     var filters = makeFilters($("[data-filters]"), paint);
     function weekVerdict(id) { var d = W.byRecipe(id); return d ? (W.state.dinners[d.key] || {}).verdict || "" : ""; }
     function mine(id) { return (lib[id] || {}).verdict || weekVerdict(id); }
@@ -1212,7 +1212,7 @@
       rows.forEach(function (li) {
         var id = li.getAttribute("data-id");
         var row = lib[id] || {};
-        var loved = verdictOf(li) === "make_again";
+        var loved = verdictOf(li) === "loved";
         var practical = (li.getAttribute("data-practical") || "").split(" ").filter(function (p) { return p && p !== "loved"; });
         if (loved) practical.push("loved");
         li.setAttribute("data-practical", practical.join(" "));
